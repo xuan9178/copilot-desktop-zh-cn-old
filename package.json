@@ -1,0 +1,18 @@
+{
+  "name": "copilot-desktop-zh",
+  "version": "0.1.1",
+  "private": true,
+  "description": "GitHub Copilot 桌面版运行时汉化（非官方）",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/cli.js start",
+    "doctor": "node src/cli.js doctor",
+    "harvest": "node src/cli.js harvest",
+    "restore": "node src/cli.js restore",
+    "build:dict": "node tools/build-dict.js",
+    "test": "node tools/test-dict.js"
+  }
+}
