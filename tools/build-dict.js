@@ -84,7 +84,11 @@ const EXTRA = [
   ['^Provided by the GitHub account @(.+) on github\\.com\\.$', '由 GitHub 账号 @$1 提供。', ''],
   ['^Search (\\d+) palettes…$', '搜索 $1 个配色…', ''],
   ['^Not installed · (.+)$', '未安装 · $1', ''],
-  ['^Account actions, @(.+)$', '账号操作，@$1', '']
+  ['^Account actions, @(.+)$', '账号操作，@$1', ''],
+  ['^Session: (.+) AI credits, Ctrl \\+ Shift \\+ U$', '会话：$1 AI 积分，Ctrl + Shift + U', ''],
+  ['^Chat messages quota: (\\d+)% used, Ctrl \\+ Shift \\+ U$', '聊天消息配额：已用 $1%，Ctrl + Shift + U', ''],
+  ['^Downloading update - (.+)$', '正在下载更新 - $1', ''],
+  ['^New session in (.+)$', '在 $1 中新建会话', '']
 ];
 for (const p of EXTRA) {
   if (seenPat.has(p[0])) continue;
